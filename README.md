@@ -90,12 +90,4 @@ See `documentation/relationship_diagram.png` for the model diagram.
 
 The `queries/` folder contains separate JavaScript files for setup, cleaning and validation, basic find/filter/projection/sort operations, aggregation and descriptive analysis, relationship-aware `$lookup` queries, indexes/performance, and safe commented update/delete examples. See `queries/README.md` for the recommended run order and precautions. The original combined `assignment1_queries.js` is retained as a single-file reference.
 
-## Before submission
 
-- [ ] Confirm the dataset's synthetic/permission status before making the repository public.
-- [ ] Import the CSV into MongoDB Compass.
-- [ ] Run setup and validation commands successfully.
-- [ ] Check the output values against the cleaning log; update the log if actual database results differ.
-- [ ] Capture genuine MongoDB screenshots and add them to `screenshots/actual-mongodb-evidence/`.
-- [ ] Review and complete the report draft; remove any placeholder statements that do not reflect work actually performed.
-- [ ] Ensure the report describes the actual dataset source and generation method accurately.
