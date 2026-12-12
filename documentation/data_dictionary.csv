@@ -1,0 +1,6 @@
+Field,Meaning,MongoDB type,Allowed values / format,Missing allowed?
+patient_id,Unique patient identifier,Integer,Positive integer,No
+name,Patient's full name,String,Non-empty text,No
+sex,Patient's sex category,String,Male; Female (as present in supplied data),No
+dob,Date of birth,Date,Valid date; source format YYYY-MM-DD,No
+insurance,Insurance provider reference,String,One of 11 provider names,No

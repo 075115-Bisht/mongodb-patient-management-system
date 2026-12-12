@@ -1,0 +1,12 @@
+Check,Before,After,Action / finding
+Total documents,36697,36697,No deletion performed
+Missing patient_id,0,0,No missing values found
+Missing name,0,0,No missing values found
+Missing sex,0,0,No missing values found
+Missing dob,0,0,No missing values found
+Missing insurance,0,0,No missing values found
+Duplicate patient IDs,0,0,No duplicate IDs found
+Invalid DOB strings,0,0,All source DOB strings parse as YYYY-MM-DD
+Sex categories,2,2,"Observed categories: Female, Male"
+Insurance categories,11,11,11 distinct provider names
+DOB data type,String (CSV representation),Date (target BSON type),Convert in MongoDB using update pipeline in query script
